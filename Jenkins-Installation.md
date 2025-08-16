@@ -31,3 +31,5 @@ chkconfig jenkins on
 cat /var/lib/jenkins/secrets/initialAdminPassword
 
 http://publicip:8080
+
+
